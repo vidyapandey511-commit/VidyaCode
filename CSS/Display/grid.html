@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .prod{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+                                  /* repeat(no of col, size of each column) */
+            background-color: skyblue;
+            gap: 20px;
+            padding: 20px;
+
+        }
+        .box{
+            background-color: lemonchiffon;
+            border: solid black 1px;
+            padding: 20px;
+            text-align: center;
+            font-size: bold;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="prod">
+        <div class="box">cake</div>
+        <div class="box">$20</div>
+        <div class="box">cookies</div>
+        <div class="box">$15</div> 
+        <div class="box">pastry</div>
+        <div class="box">$15</div>
+    </div>
+</body>
+</html>
