@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="myh">Hello Learners</h1>
+
+    <h1 id="amzn">Amazon</h1>
+
+    <button onclick="ChangeContent()">Click me to change!</button>
+
+    <script>
+        function ChangeContent(){
+            //Calling the html tag- h1 by their id name
+            //element = tag
+            const abc = document.getElementById("myh")   //selected h1 tag with id name myh in JS
+            console.log(abc)
+
+            //InnerHTML- it is used to update the content of html tag
+            abc.innerHTML = "welcome to unlox academy"
+        }
+        function ChangeAmazon(){
+            const pqr= document.getElementById("amzn")
+            console.log(pqr)
+            pqr.innerhtml = "flipkart"
+        }
+        ChangeAmazon()
+    </script>
+</body>
+</html>
