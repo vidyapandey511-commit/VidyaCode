@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo1">SALE 50% OFF ON ALL PRODUCTS</p>
+    <div class="demo2">this is div</div>
+    <button id="demo3">LOGIN</button>
+
+    <script>
+        //1.Change of Text-Content use method: .textContent
+        //Select tag
+        const ele = document.getElementById("demo1")
+        console.log(ele)
+        ele.textContent= "Welcome to Amazon"
+        //OR
+        ele.innerHTML= "Welcome to Amazon"
+
+        //2.Change/Update the HTML tag - innerHTML
+        const ele1= document.querySelector(".demo2")
+        console.log(ele1)
+        ele1.innerHTML= "<h1>SALE IS OVER</h1>"
+
+        //3.Change the style use: .style.PropertyName
+        const ele2= document.getElementById("demo3")
+        ele2.style.backgroundColor= "blue"
+        ele2.style.color= "whitw"
+        ele2.textContent="LOGOUT"
+
+    </script>
+</body>
+</html>

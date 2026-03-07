@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="p">Hello Everyone</p>
+    <p>This is second paragraph</p>
+
+    <div class="box">this is div- 0</div>
+    <div class="box">this is div- 1</div>
+
+    <p>This is third paragraph</p>
+
+    <div class="demo">Box - 0</div>
+    <div class="demo">Box - 1</div>
+
+    <script>
+        //Select html tags in JS
+        //1. getElementById("id name of tag which we want to select in js")
+        const abc= document.getElementById("p") //Selected paragraph
+        console.log(abc)
+
+        //2.ClassName
+        const xyz= document.getElementsByClassName("box")
+        console.log(xyz)
+        console.log(xyz[1])
+
+        //3.TagName
+        const pqr= document.getElementsByTagName("p")
+        console.log(pqr)
+        console.log(pqr[1])
+
+        //4.Query Selector- follow the rules of css- #id, .ClassName, TagName
+        //Single tags
+        const tag= document.querySelector(".demo")
+        console.log(tag)
+
+        //Multiple tags
+        const tags= document.querySelectorAll(".demo")
+        console.log(tags)
+
+         
+    </script>
+</body>
+</html>
