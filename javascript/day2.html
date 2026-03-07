@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //DATA TYPE PART 1 - Types of Data
+
+        //1.String- "anything inside quotes" or 'text'
+        username="john"
+        console.log(typeof(username))
+
+        //2. Number- +ve, -ve, decimal.....no qoutes write directly
+        var age=34
+        console.log(typeof(age))
+
+        // 3. BOOLEAN: true or false
+        var istrue=true
+        console.log(typeof(istrue))
+
+        // 4. Undefined: no value assigned
+        var a
+        console.log(typeof(a))
+
+        //5. NULL- Assign with null (Datatype of null is object)
+        var b=null
+        console.log(typeof(b))   //output is object
+
+        //DATA TYPES PART 2
+
+        //1. ARRAY - To store multiple data at the same time
+        //*you can also store dta of different data types together
+        // Index starts with 0
+        //SYMBOL- [DATA]- square bracket
+
+        var students=["ajay", "dev", "vania", "priya", "jay", 123, 456, true]
+        console.log(students)
+        console.log(students[2])
+        console.log(students[7])
+
+        //OBJECT - Collection of data
+        //SYMBOL- { } KEY:VALUE PAIR
+
+        var prod1= { name:"iphone", price:10000, review:"5star", available:false}
+        console.log(prod1)
+              //ObjectName.KeyName - To access the value of Particular Key
+        console.log(prod1.price)
+        console.log(prod1.available)
+    </script>
+</body>
+</html>
